@@ -1,5 +1,15 @@
 [
   {
+    "Date_AD": "12/24/2026",
+    "Date_BS": "09/09/2083",
+    "Gold_Price_Per_Tola": "248100"
+  },
+  {
+    "Date_AD": "12/23/2026",
+    "Date_BS": "09/08/2083",
+    "Gold_Price_Per_Tola": "245600"
+  },
+  {
     "Date_AD": "12/22/2026",
     "Date_BS": "09/07/2083",
     "Gold_Price_Per_Tola": "245100"
